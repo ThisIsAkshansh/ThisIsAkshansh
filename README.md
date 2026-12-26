@@ -22,7 +22,7 @@
 
 I'm **Akshansh**, a **B.Tech Computer Science & Artificial Intelligence** student at **Rishihood University**.
 I like turning dense technical concepts and ambitious ideas into interactive software — from animated Hinglish AI/LLM lecture engines with neural voiceover to hands-free macOS computer-vision controls and Three.js experiences.
-Currently exploring applied AI, multimodal interfaces, and full-stack product engineering — **[EDIT_ME: add 1–2 specific current focus areas or hackathon interests]**.
+Currently exploring applied AI, multimodal interfaces, and full-stack product engineering — 
 
 ---
 
